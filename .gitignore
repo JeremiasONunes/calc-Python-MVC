@@ -1,0 +1,100 @@
+# =========================
+# PYTHON
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribuição / build
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# Logs
+*.log
+
+# Testes / cobertura
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.pytest_cache/
+
+# =========================
+# VENV (ambiente virtual)
+# =========================
+venv/
+.env/
+.envrc
+.venv/
+
+# =========================
+# IDEs / EDITORES
+# =========================
+
+# VSCode
+.vscode/
+
+# PyCharm / IntelliJ
+.idea/
+
+# Sublime
+*.sublime-project
+*.sublime-workspace
+
+# =========================
+# SISTEMA OPERACIONAL
+# =========================
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# macOS
+.DS_Store
+
+# =========================
+# JUPYTER
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# CONFIGURAÇÕES LOCAIS
+# =========================
+*.env
+*.env.local
+*.env.*.local
+
+# =========================
+# DATABASES
+# =========================
+*.sqlite3
+*.db
+
+# =========================
+# ARQUIVOS TEMPORÁRIOS
+# =========================
+*.tmp
+*.temp
+*.swp
+
+# =========================
+# CACHE DE FERRAMENTAS
+# =========================
+.mypy_cache/
+.ruff_cache/
+.pyre/
+
+# =========================
+# ARQUIVOS DE DEPENDÊNCIA (opcional)
+# =========================
+# Se quiser versionar, remova essas linhas
+Pipfile.lock
+poetry.lock
