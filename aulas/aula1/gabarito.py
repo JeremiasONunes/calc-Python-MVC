@@ -391,14 +391,14 @@ total_geral += total3
 print("\n╔══════════════════════════════════════════════╗")
 print("║            RELATÓRIO DE VENDAS               ║")
 print("╠══════════╦══════════╦══════════╦═════════════╣")
-print("║ Produto  ║  Preço   ║  Qtd.   ║    Total    ║")
+print("║ Produto  ║  Preço   ║  Qtd.    ║    Total    ║")
 print("╠══════════╬══════════╬══════════╬═════════════╣")
 
 print(f"║ {nome1:<8} ║ R$ {preco1:>6.2f} ║ {quantidade1:>7}  ║ R$ {total1:>8.2f}  ║")
 print(f"║ {nome2:<8} ║ R$ {preco2:>6.2f} ║ {quantidade2:>7}  ║ R$ {total2:>8.2f}  ║")
 print(f"║ {nome3:<8} ║ R$ {preco3:>6.2f} ║ {quantidade3:>7}  ║ R$ {total3:>8.2f}  ║")
 
-print("╠══════════╩══════════╩══════════╬═════════════╣")
-print(f"║                    TOTAL GERAL ║ R$ {total_geral:>8.2f}  ║")
-print("╚════════════════════════════════╩═════════════╝")
+print(" ╠══════════╩══════════╩══════════╬═════════════╣")
+print(f" ║                    TOTAL GERAL ║ R$ {total_geral:>8.2f} ║")
+print(" ╚════════════════════════════════╩═════════════╝")
 
