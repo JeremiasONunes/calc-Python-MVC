@@ -363,31 +363,40 @@ print(f"Salário líquido:   R$ {salario_liquido:>7.2f}")
 # Exercício 25: ex25_mini_relatorio.py
 # ─────────────────────────────────────────────────────────────────────────
 
-produtos = []
+# Inicialização
 total_geral = 0
 
-for i in range(1, 4):
-    nome = input(f"Produto {i} - Nome: ")
-    preco = float(input(f"Produto {i} - Preço unitário: "))
-    quantidade = int(input(f"Produto {i} - Quantidade: "))
-    
-    total_produto = preco * quantidade
-    produtos.append({
-        "nome": nome,
-        "preco": preco,
-        "quantidade": quantidade,
-        "total": total_produto
-    })
-    total_geral += total_produto
+# Produto 1
+nome1 = input("Produto 1 - Nome: ")
+preco1 = float(input("Produto 1 - Preço unitário: "))
+quantidade1 = int(input("Produto 1 - Quantidade: "))
+total1 = preco1 * quantidade1
+total_geral += total1
 
+# Produto 2
+nome2 = input("Produto 2 - Nome: ")
+preco2 = float(input("Produto 2 - Preço unitário: "))
+quantidade2 = int(input("Produto 2 - Quantidade: "))
+total2 = preco2 * quantidade2
+total_geral += total2
+
+# Produto 3
+nome3 = input("Produto 3 - Nome: ")
+preco3 = float(input("Produto 3 - Preço unitário: "))
+quantidade3 = int(input("Produto 3 - Quantidade: "))
+total3 = preco3 * quantidade3
+total_geral += total3
+
+# Relatório
 print("\n╔══════════════════════════════════════════════╗")
 print("║            RELATÓRIO DE VENDAS               ║")
 print("╠══════════╦══════════╦══════════╦═════════════╣")
 print("║ Produto  ║  Preço   ║  Qtd.   ║    Total    ║")
 print("╠══════════╬══════════╬══════════╬═════════════╣")
 
-for p in produtos:
-    print(f"║ {p['nome']:<8} ║ R$ {p['preco']:>6.2f} ║ {p['quantidade']:>7}  ║ R$ {p['total']:>8.2f}  ║")
+print(f"║ {nome1:<8} ║ R$ {preco1:>6.2f} ║ {quantidade1:>7}  ║ R$ {total1:>8.2f}  ║")
+print(f"║ {nome2:<8} ║ R$ {preco2:>6.2f} ║ {quantidade2:>7}  ║ R$ {total2:>8.2f}  ║")
+print(f"║ {nome3:<8} ║ R$ {preco3:>6.2f} ║ {quantidade3:>7}  ║ R$ {total3:>8.2f}  ║")
 
 print("╠══════════╩══════════╩══════════╬═════════════╣")
 print(f"║                    TOTAL GERAL ║ R$ {total_geral:>8.2f}  ║")
